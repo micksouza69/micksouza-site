@@ -9,6 +9,14 @@
      ========================================================================== -->
 
 <meta charset="utf-8">
+<!-- Tag do Google (Analytics) com consentimento: nada de cookie até o visitante aceitar -->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+(function(){var c=null;try{c=localStorage.getItem('ms-cookies')}catch(e){}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:c==='sim'?'granted':'denied'});})();
+gtag('js',new Date());
+</script>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P9HSTDDM"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mick Souza | Curso de Inglês Online para Iniciantes - A Estrada dos Fluentes</title>
 <meta name="description" content="Curso de inglês online para iniciantes, a partir de 8 anos. Seu filho (ou você) aprende do zero, de forma natural e visual, sem decoreba. Com Mick Souza.">
@@ -167,5 +175,19 @@ footer .wrap { border-top: 1px solid var(--line); padding-block: 24px 32px; disp
   <span>© 2026 Mick Souza</span>
   <span>Barcelos · Amazonas · Brasil</span>
 </div></footer>
+<div id="ms-cookies" role="dialog" aria-label="Aviso de cookies" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;max-width:560px;margin:0 auto;background:#14241c;color:#f4f7f2;border-radius:14px;padding:14px 16px;box-shadow:0 8px 30px rgba(0,0,0,.25);font:15px/1.45 system-ui,-apple-system,'Segoe UI',sans-serif;flex-wrap:wrap;gap:10px 14px;align-items:center">
+  <p style="margin:0;flex:1 1 260px">Usamos cookies só para contar as visitas e melhorar o site. Você aceita?</p>
+  <span style="display:flex;gap:8px">
+    <button type="button" data-c="nao" style="font:inherit;font-weight:600;cursor:pointer;border-radius:999px;padding:8px 16px;background:transparent;color:inherit;border:1px solid rgba(244,247,242,.45)">Recusar</button>
+    <button type="button" data-c="sim" style="font:inherit;font-weight:700;cursor:pointer;border-radius:999px;padding:8px 16px;background:#e9b537;color:#2a1e08;border:0">Aceitar</button>
+  </span>
+</div>
+<script>
+(function(){var b=document.getElementById('ms-cookies'),c=null;try{c=localStorage.getItem('ms-cookies')}catch(e){}
+if(!c&&b){b.style.display='flex';}
+if(b)b.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute('data-c');if(!v)return;
+try{localStorage.setItem('ms-cookies',v)}catch(e){}
+if(v==='sim')gtag('consent','update',{analytics_storage:'granted'});b.style.display='none';});})();
+</script>
 </body>
 </html>
